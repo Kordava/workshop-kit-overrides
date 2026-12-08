@@ -1,0 +1,13 @@
+{
+  "template": {
+    "id": "clay-basic",
+    "slots": {
+      "tool": "loop",
+      "holder": "stand",
+      "consumables": "clay"
+    }
+  },
+  "overrides": {
+    "tool": "knife"
+  }
+}
